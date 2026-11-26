@@ -1,0 +1,7 @@
+{
+  "name": "QuickClip",
+  "description": "Two clipboard buttons above the chat input. Tap to insert, hold to edit.",
+  "authors": [{ "name": "you" }],
+  "main": "index.js",
+  "vendetta": { "icon": "ic_message_edit" }
+}
